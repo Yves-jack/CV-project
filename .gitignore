@@ -1,0 +1,10 @@
+# Notebook/runtime clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local environments
+.venv/
+venv/
+
+*.jsonl
